@@ -1,0 +1,80 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [3 0 R] >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 774 204] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1764 >>
+stream
+q
+1 0 0 1 -12 -27 cm
+q
+0.10 0.17 0.20 rg BT /F1 13 Tf 38 182 Td (Gap to the settled reading \(g\)) Tj ET
+0.83 0.87 0.86 RG 0.6 w 66 93 m 346 93 l S
+0.25 0.34 0.35 rg BT /F1 9 Tf 51 90 Td (0) Tj ET
+0.83 0.87 0.86 RG 0.6 w 66 125 m 346 125 l S
+0.25 0.34 0.35 rg BT /F1 9 Tf 51 122 Td (4) Tj ET
+0.83 0.87 0.86 RG 0.6 w 66 157 m 346 157 l S
+0.25 0.34 0.35 rg BT /F1 9 Tf 51 154 Td (8) Tj ET
+0.25 0.34 0.35 RG 0.8 w 66 159 m 66 93 l 347 93 l S
+0.25 0.34 0.35 rg BT /F1 9 Tf 162 63 Td (Elapsed time \(s\)) Tj ET
+66 93 m 66 89 l S
+0.25 0.34 0.35 rg BT /F1 9 Tf 64 77 Td (0) Tj ET
+136 93 m 136 89 l S
+0.25 0.34 0.35 rg BT /F1 9 Tf 134 77 Td (1) Tj ET
+206 93 m 206 89 l S
+0.25 0.34 0.35 rg BT /F1 9 Tf 204 77 Td (2) Tj ET
+276 93 m 276 89 l S
+0.25 0.34 0.35 rg BT /F1 9 Tf 274 77 Td (3) Tj ET
+346 93 m 346 89 l S
+0.25 0.34 0.35 rg BT /F1 9 Tf 344 77 Td (4) Tj ET
+0.04 0.38 0.36 RG 2 w 66 157 m
+89.333 142.213 112.667 132.394 136 125 c
+159.333 117.606 182.667 112.697 206 109 c
+229.333 105.303 252.667 102.848 276 101 c
+299.333 99.152 322.667 97.924 346 97 c
+S
+Q
+Q
+q
+1 0 0 1 366 -206 cm
+q
+0.10 0.17 0.20 rg BT /F1 15 Tf 38 378 Td (After the bowl lands) Tj ET
+0.10 0.17 0.20 rg BT /F1 11 Tf 38 358 Td (Set a bowl on a tared scale and leave it still. Suppose the) Tj ET
+0.10 0.17 0.20 rg BT /F1 11 Tf 38 343 Td (display starts eight grams below its settled reading. In this) Tj ET
+0.10 0.17 0.20 rg BT /F1 11 Tf 38 328 Td (example, the remaining gap halves every second.) Tj ET
+Q
+Q
+q
+1 0 0 1 366 -200 cm
+q
+0.92 0.96 0.94 rg 34 222 352 70 re f
+0.04 0.38 0.36 rg BT /F1 10 Tf 46 277 Td (Settling model) Tj ET
+0.10 0.17 0.20 rg BT /F1 18 Tf 46 253 Td (gap\(t\) = 8 exp\(-t ln 2\)) Tj ET
+0.25 0.34 0.35 rg BT /F1 10 Tf 46 234 Td (Read t in seconds and the gap in grams.) Tj ET
+Q
+Q
+
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2127
+%%EOF
